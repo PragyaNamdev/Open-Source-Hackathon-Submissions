@@ -3,32 +3,32 @@
 ## Participant Details
 
 **Full Name:**  
-<!-- Write your full name -->
+Pragya Namdev
 
 **GitHub Username:**  
-<!-- Write your GitHub username -->
+PragyaNamdev
 
 **Team Name:**  
-<!-- Write your team name -->
+CODELUNA
 
 **College/University:**  
-<!-- Write your college/university name -->
+Quantum University, Roorkee
 
 ---
 
 ## Project Details
 
 **Project Title:**  
-<!-- Write your project/idea title -->
+CodeBurnout — Developer Burnout Risk Predictor
 
 **Project Description:**  
-<!-- Explain what your project does, what problem it solves, and why it matters -->
+CodeBurnout is an AI-powered productivity and health analytics tool that analyzes a developer’s GitHub commit history to detect early signs of burnout. It tracks coding patterns such as late-night commits, weekend activity, sentiment of commit messages, and streak behavior to generate a burnout risk score (Low / Medium / High). The tool helps developers understand their work-life balance and avoid overworking before burnout occurs.
 
 **Tech Stack Used:**  
-<!-- Example: Next.js, Node.js, MongoDB, Supabase, Tailwind CSS, Python, etc. -->
+Python 3.10+, Streamlit, GitHub REST API (PyGithub), Scikit-learn (Isolation Forest), VADER NLP, Plotly, GitHub Actions, Streamlit Cloud
 
 **GitHub Repository Link:**  
-<!-- Add your public project repository link -->
+https://github.com/PragyaNamdev/codeburnout
 
 **Live Demo Link:**  
 <!-- Add deployed link if available -->
@@ -40,12 +40,12 @@
 
 ## Open Source Readiness
 
-- [ ] My project is public on GitHub
-- [ ] My repository has a proper README.md
-- [ ] I have added setup/installation instructions
-- [ ] I have added screenshots/demo where possible
-- [ ] I have added a license file
-- [ ] My project is original and built/updated during the hackathon period
+- [x] My project is public on GitHub
+- [x] My repository has a proper README.md
+- [x] I have added setup/installation instructions
+- [x] I have added screenshots/demo where possible
+- [x] I have added a license file
+- [x] My project is original and built/updated during the hackathon period
 
 ---
 
@@ -53,23 +53,23 @@
 
 Please complete these before submitting:
 
-- [ ] I have starred the Memori Labs GitHub repository  
+- [x] I have starred the Memori Labs GitHub repository  
   https://github.com/MemoriLabs/Memori
 
-- [ ] I have followed Memori Labs on LinkedIn  
+- [x] I have followed Memori Labs on LinkedIn  
   https://www.linkedin.com/company/memorilabs/
 
-- [ ] I have followed Memori Labs on X  
+- [x] I have followed Memori Labs on X  
   https://x.com/memorilab
 
-- [ ] I have checked Memori Labs social links  
+- [x] I have checked Memori Labs social links  
   https://linktr.ee/memorilabs
 
 ---
 
 ## ID Card Verification
 
-- [ ] I have generated my ID card from https://oshack.xyz
-- [ ] If my ID was not verified, I completed the mandatory verification/giveaway form and tried again
+- [x] I have generated my ID card from https://oshack.xyz
+- [x] If my ID was not verified, I completed the mandatory verification/giveaway form and tried again
 
 ---
